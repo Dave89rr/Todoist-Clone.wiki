@@ -1,6 +1,7 @@
 Goal Shape for finished Project
 
-```const state = {
+```
+state = {
   session: {
     user: {
       userId,
